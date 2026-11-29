@@ -214,7 +214,7 @@ server.registerTool(
       "Read Google Play app pages by package name or by developer. Returns one row per app with title, developer name, developer email and website as published, category, content rating, average rating, ratings and reviews count, ratings by star, install band, price, in-app purchases, ads, release and update dates, release notes, and image links, plus a free summary row per developer.",
     annotations: {
       title: "Get Google Play app details",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
