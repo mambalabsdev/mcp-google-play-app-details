@@ -1,0 +1,50 @@
+{
+  "name": "mamba-google-play-app-details",
+  "displayName": "Google Play App Details",
+  "version": "1.0.4",
+  "description": "MCP server for Google Play App Details: ratings, installs, price, and developer links for Android apps.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/google-play-app-details",
+  "repository": "https://github.com/mambalabsdev/mcp-google-play-app-details",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "google-play",
+    "play-store",
+    "android",
+    "apps",
+    "app-store-optimization",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/google-play-app-details",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-google-play-app-details/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-google-play-app-details": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-google-play-app-details@1.0.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
