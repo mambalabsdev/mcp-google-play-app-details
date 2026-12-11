@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Google Play App Details actor on Apify. Google Play app pages as rows.
 
+![Google Play App Details output sample](docs/screenshots/google-play-app-details.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
