@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Get Google Play app details",
     description:
-      "Read Google Play app pages by package name or by developer. Returns one row per app with title, developer name, developer email and website as published, category, content rating, average rating, ratings and reviews count, ratings by star, install band, price, in-app purchases, ads, release and update dates, release notes, and image links, plus a free summary row per developer.",
+      "Read Google Play app pages by package name or by developer. Returns one row per app with title, developer name, developer email and website as published, category, content rating, average rating, ratings and reviews count, ratings by star, install band, price, in-app purchases, ads, release and update dates, release notes, and image links, plus a free summary row per developer. Optional track_changes reports what moved since the last run.",
     annotations: {
       title: "Get Google Play app details",
       readOnlyHint: false,
@@ -226,6 +226,7 @@ server.registerTool(
       language: z.string().optional().describe("Page language (hl), for example en, de, pt_BR. Descriptions and labels follow it. Default en."),
       max_apps_per_developer: z.number().optional().describe("Apps to read from each developer page, in page order. Default 20, maximum 100."),
       include_description: z.boolean().optional().describe("true (default) or false. false leaves the long description empty to keep rows small. The price is the same."),
+      track_changes: z.boolean().optional().describe("true or false (default). true keeps each app's last seen rating, ratings count, installs, price, and update date in a key-value store in your own Apify account and fills the change fields (score_change, ratings_count_change, installs_count_change, price_changed, app_updated_since_last_run) on the next run. The price is the same."),
       max_charge_usd: z.number().optional().describe("Optional. The run stops before a charge that would pass this amount. Summary rows are always returned."),
     },
   },

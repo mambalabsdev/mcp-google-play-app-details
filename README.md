@@ -81,6 +81,7 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `language` | string | no | Page language (hl), for example en, de, pt_BR. Descriptions and labels follow it. Default en. |
 | `max_apps_per_developer` | number | no | Apps to read from each developer page, in page order. Default 20, maximum 100. |
 | `include_description` | boolean | no | true (default) or false. false leaves the long description empty to keep rows small. The price is the same. |
+| `track_changes` | boolean | no | true or false (default). true keeps each app's last seen rating, ratings count, installs, price, and update date in a key-value store in your own Apify account and fills the change fields (score_change, ratings_count_change, installs_count_change, price_changed, app_updated_since_last_run) on the next run. The price is the same. |
 | `max_charge_usd` | number | no | Optional. The run stops before a charge that would pass this amount. Summary rows are always returned. |
 
 ## Pricing
